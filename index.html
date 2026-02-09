@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inventory Management</title>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th,
+    td {
+      padding: 10px;
+      border: 1px solid #ccc;
+      text-align: left;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Products List</h1>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Description</th>
+        <th>Stock</th>
+      </tr>
+    </thead>
+    <tbody id="productsTable"></tbody>
+  </table>
+
+  <script>
+    const api = 'http://localhost:3000';
+
+    async function loadProducts() {
+       try {
+      const res = await axios.get(`${api}/getProducts`)
+        const table = document.getElementById('productsTable');
+        table.innerHTML = '';
+        res.data.forEach(product => {
+          const tr = document.createElement('tr');
+          tr.innerHTML = `
+          <td>${product.id}</td>
+          <td>${product.productName || product.product}</td>
+          <td>${product.description || ''}</td>
+          <td>${product.stock}</td>
+        `;
+          table.appendChild(tr);
+        });
+
+      } catch (err) {
+
+        console.error('Error fetching products:', err);
+      }
+    }
+
+    loadProducts();
+  </script>
+
+</body>
+
+</html>

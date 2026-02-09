@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "productName": "veg Rolls",
+    "description": "Preferred by Both Vegetarains and Non Vegetarians",
+    "stock": true
+  },
+  {
+    "id": 2,
+    "productName": "Chicken",
+    "description": "Preferred by Non vegetarians",
+    "stock": true
+  },
+  {
+    "id": 3,
+    "productName": "Noodles",
+    "description": "Preferred by Both Vegetarians and Non Vegetarians",
+    "stock": false
+  },
+  {
+    "id": 4,
+    "productName": "Mandhi",
+    "description": "Mandhi is a Arabian dish from Yemen featuring slow-cooked meat (lamb or chicken) and rice",
+    "stock": true
+  },
+  {
+    "id": 5,
+    "productName": "Veg biriyani",
+    "description": "Spiced rice with vegetables",
+    "stock": true
+  },
+  {
+    "id": 6,
+    "productName": "Paneer Tikka",
+    "description": "Preferred by Both Vegetarians and Non Vegetarians",
+    "stock": true
+  },
+  {
+    "id": 7,
+    "productName": "French Fries",
+    "description": "Preferred by Both Vegetarians and Non Vegetarians",
+    "stock": false
+  },
+  {
+    "id": 8,
+    "productName": "Chicken Burger",
+    "description": "Spiced rice with vegetables",
+    "stock": true
+  },
+  {
+    "id": 9,
+    "productName": "Samosa",
+    "description": "Preferred by Both Vegetarians and Non Vegetarians",
+    "stock": true
+  },
+  {
+    "id": 10,
+    "productName": "Fried Rice",
+    "description": "Prefered by both vegetarians non vegetarians ",
+    "stock": false
+  }
+]
